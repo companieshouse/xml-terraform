@@ -89,7 +89,9 @@ rds_ingress_groups = [
   "sgr-admin-sites-asg-*",
   "sgr-gfn-app-001-*",
   "sgr-chips-oltp-db*",
-  "sgr-chips-rep-db*"
+  "sgr-chips-rep-db*",
+  "live-chips-db",
+  "live-chips-db-dataguard"
 ]
 
 # RDS logging

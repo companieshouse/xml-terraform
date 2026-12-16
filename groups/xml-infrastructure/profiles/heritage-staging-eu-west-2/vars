@@ -56,7 +56,7 @@ nfs_mounts = {
 }
 
 nfs_finance_mounts = {
-    upload = { local_mount_point = "/mnt/nfs/e5_upload" 
+    upload = { local_mount_point = "/mnt/nfs/e5_upload"
     }
 }
 
@@ -86,6 +86,8 @@ rds_ingress_groups = [
   "xml-frontend-tuxedo-staging*",
   "sgr-ewf-bep-*",
   "sgr-admin-sites-asg-*",
+  "staging-chips-db",
+  "staging-chips-db-dataguard"
 ]
 
 # RDS logging
